@@ -1,0 +1,3 @@
+Q1: because it makes pakages wait until both test jobs have passed, which will prevent building images from broken code. If one test job fails, pakage is skipped and never runs
+Q2: with continuous delivery the code is ready to release but needs to be approved in order to release and for continuous deployment the code goes live automatically as soon as it passes the test
+Q3: GitHub Actions is hosted by GitHub but Jenkins is self-hosted so a company installs and runs it on its own servers. A company might choose Jenkins for control, The code and builds stay inside the company network
